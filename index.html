@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Showersort™️ Official Webpage</title>
+	</head>
+	<body>
+		<h1>Showersort</h1>
+		<h6>The cleanest sorting algorithm to ever exist!</h6>
+		<a href="#demo">Try it now</a>
+		<p>
+			Showersort™️ is an innovative new sorting algorithm based on the concept of a shower. While this may be foreign to many computer
+			science students, it is a very clean and effective sorting algorithm.
+		</p>
+		<h2>How does it work?</h2>
+		<p>
+			A physics simulation is set up with a showerhead and a floor. For each item in the unsorted array, a water droplet is spawned
+			at the showerhead. It is given an initial downwards velocity of its numeric value. Then, the simulation is ran. Whenever a droplet hits
+			the ground, its value gets added to the sorted array.
+		</p>
+		<h1 id="demo">Demo</h1>
+		<p>
+			Enter a JSON-formatted list of numbers in the textarea, or create a
+			<button id="random">random list</button> with <input type="number" id="random-count" value="100"/> items.
+		</p>
+		<textarea id="list"></textarea><br/>
+		
+		<button id="sort-button">Sort!</button><br/>
+
+		<canvas id="visualization"></canvas>
+		
+		<p>Sorted:</p><textarea id="sorted"></textarea><br/>
+
+		<script src="showersort.js"></script>
+	</body>
+</html>
