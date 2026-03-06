@@ -23,8 +23,8 @@ document.querySelector("#sort-button").addEventListener("click", () => {
 	context.fillRect(context.canvas.width * 0.2, 80, context.canvas.width * 0.6, 15)
 	const animationFrameHandler = () => {
 		showersortPhysicsTick()
+		document.querySelector("#sorted").value = JSON.stringify(showersortSortedList)
 		if (showersortDroplets.length <= 0) {
-			document.querySelector("#sorted").value = JSON.stringify(showersortSortedList)
 			alert("All done!")
 			return
 		}
